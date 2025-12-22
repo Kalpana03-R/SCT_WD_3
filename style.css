@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#0f172a,#0f766e);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#e5e7eb;
+    transition:0.4s;
+}
+
+/* Alternate Theme */
+body.alt-theme{
+    background: linear-gradient(135deg,#020617,#155e75);
+}
+
+/* Navbar */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:14px 22px;
+    background:#020617;
+    display:flex;
+    justify-content:space-between;
+    font-weight:600;
+}
+
+/* Small Theme Button */
+#themeBtn{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    border:none;
+    background:#14b8a6;
+    cursor:pointer;
+}
+
+/* Quiz Card */
+.quiz-container{
+    width:430px;
+    background:white;
+    color:#111827;
+    padding:28px;
+    border-radius:18px;
+    box-shadow:0 25px 50px rgba(0,0,0,0.45);
+    margin-top:90px;
+}
+
+body.alt-theme .quiz-container{
+    background:#f8fafc;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:16px;
+}
+
+/* Options */
+.option{
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #cbd5f5;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.option:hover{
+    background:#ecfeff;
+    border-color:#14b8a6;
+}
+
+/* Button */
+button{
+    width:100%;
+    margin-top:16px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#0f766e;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#115e59;
+}
+
+/* Result */
+.result{
+    display:none;
+    text-align:center;
+}
